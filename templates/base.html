@@ -7,11 +7,19 @@
     <title>{% block title %}{% endblock %}</title>
 </head>
 <body>
-    <div class="header">
-        <div class="logo">
+    <header class="header-container">
+        <div class="logo-block">
             <img class="logo" src="{{ url_for('static', filename='images/logo.jpg') }}" alt="">
-            <span class="text">ФОРУМ ШКОЛЬНИКОВ</span>
+            <div class="site-title">
+                <span>ФОРУМ</span>
+                <span>ШКОЛЬНИКОВ</span>
+            </div>
         </div>
-    </div>
+        <nav class="nav-menu">
+            <a href="/">Главная</a>
+            <a href="/about">О нас</a>
+            <a href="/contacts">Контакты</a>
+        </nav>
+    </header>
 </body>
 </html>
