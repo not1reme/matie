@@ -1,8 +1,25 @@
-{% extends 'base.html' %}
+{% extends "base.html" %}
 
+{% block title %}Главная — Форум школьников{% endblock %}
 
-{% block title %}
-{% endblock %}
+{% block content %}
+    <section class="hero">
+        <h1>Добро пожаловать на Форум школьников!</h1>
+        <p>Общайся, задавай вопросы, делись опытом и находи друзей.</p>
+    </section>
 
-{% block body %}
+    <section class="features">
+        <div class="feature-card">
+            <h3>Обсуждения</h3>
+            <p>Создавай темы и участвуй в дискуссиях на любые школьные темы.</p>
+        </div>
+        <div class="feature-card">
+            <h3>Помощь с уроками</h3>
+            <p>Задавай вопросы по математике, физике, литературе и другим предметам.</p>
+        </div>
+        <div class="feature-card">
+            <h3>События</h3>
+            <p>Узнавай о конкурсах, олимпиадах и школьных мероприятиях.</p>
+        </div>
+    </section>
 {% endblock %}

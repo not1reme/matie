@@ -6,6 +6,7 @@
     <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
     <title>{% block title %}{% endblock %}</title>
 </head>
+
 <body>
     <header class="header-container">
         <div class="logo-block">
@@ -21,5 +22,6 @@
             <a href="/contacts">Контакты</a>
         </nav>
     </header>
+    <main class="main-content">{% block content %}{% endblock %}</main>
 </body>
 </html>
